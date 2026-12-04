@@ -50,8 +50,10 @@ Archivos y evidencias en el repositorio
 
 Workflow exportado: TutorBot_n8n (3).json
 
-Nodos nuevos en n8n: nuevos nodos.png
+Nodos nuevos en n8n: nuevos-nodos.png
 
-Evidencia en Google Sheets: evidencia google sheets.png
+Evidencia en Google Sheets: evidencia-sheet-estudiante.png
 
-Prueba exitosa en Telegram: evidencia telegram.png
+evidencia en Google Sheets: evidencia-sheet-tutorias
+
+Prueba exitosa en Telegram: evidencia-telegram.png
